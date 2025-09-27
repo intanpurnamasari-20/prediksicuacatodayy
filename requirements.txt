@@ -1,0 +1,10 @@
+streamlit
+xarray
+netCDF4
+h5netcdf
+scipy
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
